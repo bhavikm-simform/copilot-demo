@@ -33,8 +33,7 @@ A modern web application for searching surf locations and viewing marine weather
 - Location search using Open-Meteo geocoding API
 - Marine weather data visualization
 - Responsive modern UI
-- Dark/light theme support
-
+  
 #### Tech Stack
 - Next.js 15.5 with App Router
 - TypeScript
