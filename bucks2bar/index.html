@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bucks2Bar</title>
+  <!-- Latest Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Latest Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg" id="theme-navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand fs-2" href="#">Bucks2Bar</a>
+    </div>
+  </nav>
+
+  <!-- Tabs Section -->
+  <div class="container mt-4">
+    <div class="container">
+      <h1 class="text-center mt-5">Welcome to Bucks2Bar</h1>
+    </div>
+
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="data-tab" data-bs-toggle="tab" data-bs-target="#data" type="button"
+          role="tab" aria-controls="data" aria-selected="true">Data</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="chart-tab" data-bs-toggle="tab" data-bs-target="#chart" type="button" role="tab"
+          aria-controls="chart" aria-selected="false">Chart</button>
+      </li>
+    </ul>
+    <div class="tab-content mt-3" id="myTabContent">
+      <div class="tab-pane fade show active" id="data" role="tabpanel" aria-labelledby="data-tab">
+        <div class="container mt-4">
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">January</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="850">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="600">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">February</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="700">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="400">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">March</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="950">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="700">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">April</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="800">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="500">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">May</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="650">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="300">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">June</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="900">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="700">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">July</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="750">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="500">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">August</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="820">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="600">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">September</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="780">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="400">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">October</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="990">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="800">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">November</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="600">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="350">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="fw-bold">December</label>
+              <div class="row mb-2">
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Income</span>
+                    <input type="text" class="form-control" placeholder="Enter income" aria-label="Income" value="880">
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="input-group">
+                    <span class="input-group-text">Expenses</span>
+                    <input type="text" class="form-control" placeholder="Enter expenses" aria-label="Expenses"
+                      value="700">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="chart" role="tabpanel" aria-labelledby="chart-tab">
+        <!-- add a input for email with bootstarp -->
+        <div class="container mt-4">
+          <div class="mb-3 input-group">
+            <span class="input-group-text">Email</span>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+          </div>
+        </div>
+        <canvas id="myChart" style="max-height: 400px;"></canvas>
+        <!-- bootstarp button with Download button -->
+        <div class="text-center mt-3">
+          <button class="btn btn-primary" id="downloadChart">Download Chart</button>
+          <button id="sendEmail" class="btn btn-info">Email me</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Latest Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>    	// Apply theme based on browser preference or fallback to light theme    	const navbar = document.getElementById('theme-navbar');    	const prefersDarkScheme = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (prefersDarkScheme) { navbar.classList.add('navbar-dark', 'bg-dark'); } else { navbar.classList.add('navbar-light', 'bg-light'); }  </script>
+  <script src="js/chart.js"></script>
+</body>
+
+</html>
